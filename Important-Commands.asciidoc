@@ -1,0 +1,2 @@
+### List all application process running on perticular port
+* lsof -i :<portnumber>
